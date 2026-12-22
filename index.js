@@ -1,12 +1,12 @@
 // ==UserScript==
-// @name         Refined GitHub Last Read
+// @name         [Deprecated] Refined GitHub Last Read
 // @namespace    https://greasyfork.org/en/scripts/519044-refined-github-last-read
-// @version      0.0.2
-// @description  Show the last read position of issues and pull requests in GitHub.
+// @version      0.0.3
+// @description  Deprecated: Moved to https://github.com/antfu/refined-github-userscript. Show the last read position of issues and pull requests in GitHub.
 // @author       Anthony Fu (https://github.com/antfu)
 // @license      MIT
-// @homepageURL  https://github.com/antfu/refined-github-last-read
-// @supportURL   https://github.com/antfu/refined-github-last-read
+// @homepageURL  https://github.com/antfu/refined-github-userscript
+// @supportURL   https://github.com/antfu/refined-github-userscript
 // @match        https://github.com/**
 // @icon         https://www.google.com/s2/favicons?sz=64&domain=github.com
 // @grant        GM_getValue

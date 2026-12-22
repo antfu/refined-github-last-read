@@ -1,5 +1,14 @@
 # Userscript: Refined GitHub Last Read
 
+> [!WARNING]
+> **This userscript is deprecated.** It has been consolidated into [Anthony's Refined GitHub Userscript](https://github.com/antfu/refined-github-userscript).
+>
+> Please uninstall this script and install the new combined userscript instead:
+> - **Repository**: https://github.com/antfu/refined-github-userscript
+> - **1-Click Install**: [Install `index.user.js`](https://raw.githubusercontent.com/antfu/refined-github-userscript/main/index.user.js)
+>
+> Existing options and storage (`last-read-auto-scroll` and `refined-github-last-read:*`) are preserved automatically.
+
 Show the last read position of issues and pull requests in GitHub.
 
 [Install on Greasyfork](https://greasyfork.org/en/scripts/519044-refined-github-last-read)
